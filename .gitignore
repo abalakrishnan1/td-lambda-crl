@@ -1,0 +1,5 @@
+__pycache__/
+results/
+spiral/results_spiral/
+slurm/logs/
+ogbench_tdl/ogbench/
