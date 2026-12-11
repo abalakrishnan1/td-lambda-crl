@@ -1,0 +1,5 @@
+pointmaze-medium-stitch-v0     lam=1.0   n=8 success=  3.5 ±  4.7 [95% CI 0.7, 6.8]  mc=1.00 w=0.00 clip=0.000  (published CRL 0 ± 1)
+pointmaze-medium-stitch-v0     lam=0.99  n=8 success= 27.5 ±  7.2 [95% CI 23.1, 32.5]  mc=0.63 w=0.76 clip=0.012  (published CRL 0 ± 1)
+pointmaze-medium-stitch-v0     lam=0.9   n=8 success= 21.7 ±  4.2 [95% CI 19.1, 24.4]  mc=0.14 w=0.66 clip=0.006  (published CRL 0 ± 1)
+pointmaze-medium-stitch-v0     lam=0.0   n=8 success=  0.0 ±  0.0 [95% CI 0.0, 0.0]  mc=0.02 w=0.36 clip=0.000  (published CRL 0 ± 1)
+wrote /storage/ice1/9/1/tdeo7/td-lambda-crl/final_results/ogbench

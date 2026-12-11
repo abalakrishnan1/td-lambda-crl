@@ -1,0 +1,31 @@
+OGBench success (%) at a common step: mean ± std over seeds that reached it
+  pointmaze-medium-stitch-v0   lam=1.0   step=300k n=16    1.8 ±  2.0
+  pointmaze-medium-stitch-v0   lam=1.0   step=400k n=16    2.6 ±  3.6
+  pointmaze-medium-stitch-v0   lam=1.0   step=700k n=12    3.8 ±  4.8
+  pointmaze-medium-stitch-v0   lam=1.0   step=1000k n=8    3.7 ±  4.6
+  pointmaze-medium-stitch-v0   lam=0.99  step=300k n=16   24.0 ±  8.7
+  pointmaze-medium-stitch-v0   lam=0.99  step=400k n=11   24.1 ±  6.3
+  pointmaze-medium-stitch-v0   lam=0.99  step=700k n=8   25.9 ±  5.2
+  pointmaze-medium-stitch-v0   lam=0.99  step=1000k n=8   27.8 ±  8.2
+  pointmaze-medium-stitch-v0   lam=0.9   step=300k n=12   21.2 ±  8.2
+  pointmaze-medium-stitch-v0   lam=0.9   step=400k n=12   25.0 ±  7.5
+  pointmaze-medium-stitch-v0   lam=0.9   step=700k n=8   19.7 ±  4.8
+  pointmaze-medium-stitch-v0   lam=0.9   step=1000k n=8   24.6 ±  6.0
+  pointmaze-medium-stitch-v0   lam=0.0   step=300k n=12    0.2 ±  0.7
+  pointmaze-medium-stitch-v0   lam=0.0   step=400k n=12    0.0 ±  0.1
+  pointmaze-medium-stitch-v0   lam=0.0   step=700k n=12    0.0 ±  0.0
+  pointmaze-medium-stitch-v0   lam=0.0   step=1000k n=8    0.0 ±  0.0
+
+Point Spiral11x11 (online), eval success (%) from logs
+  lam=1.0   step=200k n=5   67.6 ±  6.0   (all seeds reached 800k)
+  lam=1.0   step=500k n=5   75.2 ±  5.0   (all seeds reached 800k)
+  lam=1.0   step=800k n=5   76.0 ±  6.5   (all seeds reached 800k)
+  lam=0.99  step=200k n=5   71.4 ±  6.6   (all seeds reached 800k)
+  lam=0.99  step=500k n=5   74.6 ±  6.3   (all seeds reached 800k)
+  lam=0.99  step=800k n=5   76.8 ±  7.3   (all seeds reached 800k)
+  lam=0.9   step=200k n=5   73.4 ±  8.2   (all seeds reached 500k)
+  lam=0.9   step=500k n=5   70.0 ±  8.0   (all seeds reached 500k)
+  lam=0.9   step=500k n=5   70.0 ±  8.0   (all seeds reached 500k)
+  lam=0.0   step=200k n=5   65.0 ±  4.2   (all seeds reached 800k)
+  lam=0.0   step=500k n=5   64.0 ±  4.6   (all seeds reached 800k)
+  lam=0.0   step=800k n=5   58.6 ±  5.1   (all seeds reached 800k)
